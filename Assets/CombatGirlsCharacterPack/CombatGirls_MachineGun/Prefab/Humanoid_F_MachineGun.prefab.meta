@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 2e743096022a08a409ba5ae411433c34
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399288
+  packageName: CombatGirls_MachineGunCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_MachineGun/Prefab/Humanoid_F_MachineGun.prefab
+  uploadId: 974106

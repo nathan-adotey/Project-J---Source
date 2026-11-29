@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 702ca666597a0e9468e3a978890394ea
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301879
+  packageName: Female Runner Animset - Free Run&Sprint
+  packageVersion: 1.1.1
+  assetPath: Assets/FemaleRunnerAnimset/Controllers/Base/Movements/Sprint/StrafeSprint_8way_Bwd.controller
+  uploadId: 888606

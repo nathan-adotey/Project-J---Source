@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e20fe89cb6429694181fdb1ef9b150f1
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329559
+  packageName: CombatGirls_DualKatanaCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_DualKatana/Prefab/DualKatanaGirl_FullBody.prefab
+  uploadId: 974116

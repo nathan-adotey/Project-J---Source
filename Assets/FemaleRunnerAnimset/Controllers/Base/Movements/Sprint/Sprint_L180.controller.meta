@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 861b05865546c344591aba465059f509
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301879
+  packageName: Female Runner Animset - Free Run&Sprint
+  packageVersion: 1.1.1
+  assetPath: Assets/FemaleRunnerAnimset/Controllers/Base/Movements/Sprint/Sprint_L180.controller
+  uploadId: 888606

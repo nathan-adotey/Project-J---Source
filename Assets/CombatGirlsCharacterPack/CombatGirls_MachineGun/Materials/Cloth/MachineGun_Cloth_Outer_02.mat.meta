@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f44b93b48fd6a3a4aa1bcdc9c4ad07fb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399288
+  packageName: CombatGirls_MachineGunCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_MachineGun/Materials/Cloth/MachineGun_Cloth_Outer_02.mat
+  uploadId: 974106

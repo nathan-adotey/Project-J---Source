@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f41483dab2dd1f48aef9b358fb75912, type: 3}
+  m_Name: Camera Config
+  m_EditorClassIdentifier: Assembly-CSharp::CameraConfig
+  distance: 5
+  minDistance: 1
+  pivotOffset: {x: 0, y: 1, z: 0}
+  minPitch: -35
+  maxPitch: 70
+  mouseSensitivity: 0.15
+  stickSensitivity: 180
+  rotationSmoothTime: 0.01
+  positionSmoothTime: 0.01
+  invertY: 0
+  collisionRadius: 0.25
+  collisionMask:
+    serializedVersion: 2
+    m_Bits: 4294967295

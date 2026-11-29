@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fb7dcc6817dbd3141bf269b5cae47259
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399288
+  packageName: CombatGirls_MachineGunCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_MachineGun/Prefab/Prefab_Parts/Weapon_MachineGun.prefab
+  uploadId: 974106

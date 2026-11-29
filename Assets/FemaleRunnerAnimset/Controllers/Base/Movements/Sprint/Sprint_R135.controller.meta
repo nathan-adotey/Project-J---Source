@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0caf71fcd57af2b42bdc43ebf8d83ace
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301879
+  packageName: Female Runner Animset - Free Run&Sprint
+  packageVersion: 1.1.1
+  assetPath: Assets/FemaleRunnerAnimset/Controllers/Base/Movements/Sprint/Sprint_R135.controller
+  uploadId: 888606

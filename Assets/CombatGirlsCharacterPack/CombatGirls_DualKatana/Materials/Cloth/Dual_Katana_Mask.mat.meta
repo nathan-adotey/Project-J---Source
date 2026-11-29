@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d65964ed0691ec94fa6e4bc866fc35fb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329559
+  packageName: CombatGirls_DualKatanaCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_DualKatana/Materials/Cloth/Dual_Katana_Mask.mat
+  uploadId: 974116

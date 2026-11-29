@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 79adc1f7766865c4392248dfc2fd8d44
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 329559
+  packageName: CombatGirls_DualKatanaCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_DualKatana/Materials/Weapon/Weapon_Dual_Katana_04.mat
+  uploadId: 974116

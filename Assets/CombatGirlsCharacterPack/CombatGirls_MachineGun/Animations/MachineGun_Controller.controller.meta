@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d95528e9a9fd6f145bda11dfb278ab45
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399288
+  packageName: CombatGirls_MachineGunCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_MachineGun/Animations/MachineGun_Controller.controller
+  uploadId: 974106

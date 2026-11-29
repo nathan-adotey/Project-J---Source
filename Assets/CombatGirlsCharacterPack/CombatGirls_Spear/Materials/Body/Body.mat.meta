@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c83120746d0826745a738c1bd11668ed
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 405892
+  packageName: CombatGirls_SpearCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_Spear/Materials/Body/Body.mat
+  uploadId: 990650

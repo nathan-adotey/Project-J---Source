@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c1940fec3ad05d94b8403f8c17b62e14
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 301879
+  packageName: Female Runner Animset - Free Run&Sprint
+  packageVersion: 1.1.1
+  assetPath: Assets/FemaleRunnerAnimset/Controllers/Base/Movements/Sprint/Sprint_R45.controller
+  uploadId: 888606

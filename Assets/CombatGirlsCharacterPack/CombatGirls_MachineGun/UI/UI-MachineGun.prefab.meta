@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 41beaaeecccfa4a4ebdc19c687a93408
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399288
+  packageName: CombatGirls_MachineGunCharacterPack
+  packageVersion: 1.3.1
+  assetPath: Assets/CombatGirlsCharacterPack/CombatGirls_MachineGun/UI/UI-MachineGun.prefab
+  uploadId: 974106
